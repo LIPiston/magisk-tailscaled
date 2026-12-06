@@ -1,6 +1,6 @@
 {
-  "source_hash": "74d0c06ea4e82bf38590c75fbbc6a5e8a3c72fe8c53587e869b6d9f3e7b4bd41",
+  "source_hash": "184f215f73674519412f114e37a5ccd4306ec4041e33fcdd55d83033e73769c1",
   "tailscale_android_tag": "v1.98.8-android",
   "module_version": "nightly",
-  "artifact_date": "20261129"
+  "artifact_date": "20261206"
 }
